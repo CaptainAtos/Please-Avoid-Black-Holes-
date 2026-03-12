@@ -40,4 +40,9 @@ public class Asteroid : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+    private void OnParticleCollision(GameObject other)
+    {
+        Destroy(gameObject);
+    }
 }
